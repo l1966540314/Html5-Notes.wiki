@@ -76,3 +76,28 @@
 </html>
 
 ```
+
+```html
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>图片</title>
+	</head>
+	<body>
+		<dl>
+			<dt>
+				<img src="https://www.baidu.com/img/bd_logo1.png" title="日本" alt="高田的图片"/>
+			</dt>
+			<dd>
+				高田气囊阴魂不散 澳大利亚要求停止上路
+			</dd>
+		</dl>
+		
+		<img src="img2.jpg" />
+		<img src="../img3.gif" />
+		<img src="imges/imge1.jpg" />
+	</body>
+</html>
+
+```
