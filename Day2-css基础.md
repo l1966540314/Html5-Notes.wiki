@@ -151,14 +151,18 @@ p{
 				color: yellow;
 			}.bg{
 				background-color: blue;
+			}.line3{
+				color: green;
+			}#lin4{
+				color: goldenrod;
 			}
 		</style>
 	</head>
 	<body>
 		<div class="box">床前明月光</div>
 		<div id="box2" class="bg">疑是地上霜</div>
-		<div class="bg">举头望明月</div>
-		<div>低头思故乡</div>
+		<div class="line3 bg">举头望明月</div>
+		<div id="lin4">低头思故乡</div>
 		<dl>
 			<dt>图片</dt>
 			<dd>GIF搞笑</dd>
