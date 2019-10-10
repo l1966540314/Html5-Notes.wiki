@@ -70,3 +70,29 @@
 </html>
 
 ```
+### 样式style的使用
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+//内部样式		
+		<style type="text/css">
+			p{
+				color: #a65421;
+			}
+		</style>
+	</head>
+	<body>
+//行内样式
+		<h1 style="color: #45e461;">静夜思</h1>
+		<p>床前明月光</p>
+		<p>疑是地上霜</p>
+		<p>举头望明月</p>
+		<p>低头思故乡</p>
+	</body>
+</html>
+
+```
