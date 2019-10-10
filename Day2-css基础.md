@@ -132,4 +132,37 @@ p{
 	color: red;
 }
 
+### 标签
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<style>
+			*{
+				margin: 0;
+				padding: 0;
+			}
+			div.box{
+				color: red;
+			}#box2{
+				color: yellow;
+			}.bg{
+				background-color: blue;
+			}
+		</style>
+	</head>
+	<body>
+		<div class="box">床前明月光</div>
+		<div id="box2" class="bg">疑是地上霜</div>
+		<div class="bg">举头望明月</div>
+		<div>低头思故乡</div>
+		<dl>
+			<dt>图片</dt>
+			<dd>GIF搞笑</dd>
+		</dl>
+	</body>
+</html>
+
 ```
