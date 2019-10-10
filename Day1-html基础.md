@@ -101,3 +101,92 @@
 </html>
 
 ```
+
+```html
+<!doctype html>
+<html>
+	<head>
+		<meta charset="utf-8" />
+		<title>表格</title>
+	</head>
+	<body>
+		<table border="1" width="500" height="150" cellspacing="0" bordercolor="#346781" bgcolor="aqua">
+			<tr align="center">
+				<td bgcolor="#e634A3">
+					1
+				</td>
+				<td>
+					2
+				</td>
+				<td>
+					3
+				</td>
+			</tr>
+			
+			<tr valign="bottom">
+				<td>
+					1
+				</td>
+				<td>
+					2
+				</td>
+				<td>
+					3
+				</td>
+			</tr>
+			
+			<tr>
+				<td rowspan="2">
+					1
+				</td>
+				<td>
+					2
+				</td>
+				<td>
+					3
+				</td>
+			</tr>
+			
+			<tr>
+				<!--<td>
+					1
+				</td>-->
+				<td colspan="2">
+					2
+				</td>
+				<!--<td>
+					3
+				</td>-->
+			</tr>
+		</table>
+	</body>
+</html>
+
+```
+
+```html
+<!doctype html>
+<html>
+	<head>
+		<title>超链接</title>
+		<meta charset="utf-8" />
+	</head>
+	<body>
+		<p>点击进入<a href="https://www.baidu.com" title="百度官网" target="_self">百度</a>搜索本页面</p>
+		<p>点击进入<a href="https://www.baidu.com" title="百度官网" target="_blank">百度</a>搜索跳到新页面</p>
+		<div>
+			<p>
+				点击进入
+				<a href="index.html">index界面</a>
+			</p>
+			<p>好的就这样<span style="color: red;">吗?</span><br/>是的.</p>
+			<p>
+				<a href="list.html">
+					<img src="img3.gif" title="gif图片"/>
+				</a>
+			</p>
+		</div>
+	</body>
+</html>
+
+```
