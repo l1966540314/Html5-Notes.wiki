@@ -96,3 +96,40 @@
 </html>
 
 ```
+### 外部链接css
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		
+		<style type="text/css">
+			/*p{
+				color: #a65421;
+			}*/
+			
+			@import url("css/css.css");
+			
+		</style>
+		
+		<!--<link href="css/css.css" rel="stylesheet" type="text/css" />-->
+	</head>
+	
+	<body>
+		<h1 style="color: #45e461;">静夜思</h1>
+		<p>床前明月光</p>
+		<p>疑是地上霜</p>
+		<p>举头望明月</p>
+		<p>低头思故乡</p>
+	</body>
+	<!--<div></div>-->
+</html>
+
+
+p{
+	color: red;
+}
+
+```
