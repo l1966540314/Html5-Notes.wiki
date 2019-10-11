@@ -65,3 +65,42 @@
 </html>
 
 ```
+
+### float的使用
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title>
+			
+		</title>
+		<style>
+			div{
+				width: 200px; height: 200px; float: left;
+			}
+			.line1{
+				background: red;
+			}
+			.line2{
+				background: green; height: 300px;
+			}
+			.line3{
+				background: blue; 
+			}
+			.line4{background: yellow;}
+			#content{width: 1000px; height: 500px; background: black;}
+		</style>
+	</head>
+	<body>
+		<div id="content">
+			<div class="line1"></div>
+			<div class="line2"></div>
+			<div class="line3"></div>
+			<div class="line4"></div>
+		</div>
+	</body>
+</html>
+
+```
