@@ -230,3 +230,162 @@
 		</body>
 	</html>
 ```
+
+### 基本标签使用2
+
+```HTML
+<!doctype html>
+<html>
+	<head>
+		<title>网页的标题</title>
+		<meta charset="utf-8"  />
+	</head>
+	<body>
+	
+		<ol>
+			<li><a href="html/news.html" title="这是谁" target="_blank">小坤坤打蓝球</a>
+				<ol>
+					<li>姿势很帅</li>
+				</ol>
+			</li>
+			<li>吴京成首位150亿影帝，多部电影成爆款，为报答</li>
+			<li>她19岁出道，曾是胡歌前女友，今33岁活成别人</li>
+			<li>她被梁朝伟宠了6年，却输给了刘嘉玲，如今54岁</li>
+		</ol>
+		
+		<ul>
+			<li>吴京成首位150亿影帝，多部电影成爆款，为报答
+				<ul>
+					<li>帅的</li>
+				</ul>
+			</li>
+			<li>她19岁出道，曾是胡歌前女友，今33岁活成别人</li>
+			<li>她被梁朝伟宠了6年，却输给了刘嘉玲，如今54岁</li>
+		</ul>
+		<dl>
+			<dt><img src="pic02.jpg" /></dt>
+			<dd>说起江疏影，相信大家并不陌生， 她毕业于上海戏剧学院，和郑恺、陈赫等都是同学，之后取得英国东英格利亚大学传媒经济学硕士学位，成为了娱乐圈名副其实的学霸。</dd>
+		</dl>
+		<img src="images/pic03.gif" />
+			<!--
+				html常用的标签（标记）
+				
+				1，h1....h6 文本的标题    特点，文字会自带加粗
+				2,<p></p> 段落文本   特点，自带段间距
+				3,&nbsp;  空格  和当前的文字和字号都有关系
+				4，<b></b><strong></strong>  加粗
+				5,<br /> 强制换行
+				6,<hr />  水平线
+				7，<em>></em><i></i> 倾斜
+				8，列表
+					1）有序列表 <ol><li></li></ol>
+					2)无序列表<ul><li></li></ul>
+					3）自定义列表 <dl><dt></dt><dd></dd></dl>
+				9,<img src="图片的路径" /> 插入图片	
+				10,<a href="#"></a>超链接   自带下划线，并且文字的颜色为蓝色
+					窗口的打开方式
+					tartget="_self" 默认窗口打开
+					tartget="_blank"  新窗口打开
+					
+				11,div(相当于大容器)  12，span(文章的一小节，或者是一小段的时候用)
+					
+					
+			在哪个html文件里写，哪个叫当前文件
+			你想找谁，谁叫目标文件
+			
+			相对路径
+			1,当前文件和目标文件挨着的话，直接写目标文件的名字.后缀
+			2,当前文件和目标文件的文件夹挨着的话，直接写文件夹的名字，然后/目标文件的名字.后缀
+			3,当前文件所处的文件夹与目标文件挨着的话，先../返回上一级，然后直接写目标文件名字.后缀
+			
+			用斜杠表示下一级
+			用../表示上一级
+			
+			
+			
+			html语法：
+			
+			双标记（签） <标签名称 属性1（名）="属性值1" 属性2="属性值2"....></标签名称>
+			单标记（签）<标签名称 属性1（名）="属性值1" 属性2="属性值2".... /> <br /><hr /><meta /><img />
+			
+			-->
+	</body>
+</html>
+```
+
+### 表标签的使用
+
+```HTML
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+	</head>
+	<body>
+		<table border="1" width="400" height="200" cellspacing="0" bordercolor="#e22018" cellpadding="10">
+			<tr align="center" valign="middle">
+				<td>1</td>
+				<td>2</td>
+				<td>3</td>
+				<td>4</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>1</td>
+				<td>2</td>
+				<td>3</td>
+				<td>4</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td colspan="5">1</td>
+			</tr>
+			
+		</table>
+		
+		<br />
+		<table border="1" width="400" height="200" cellspacing="0" bordercolor="#e22018" cellpadding="10">
+			<tr align="center" valign="middle">
+				<td>1</td>
+				<td rowspan="3">2</td>
+				<td>3</td>
+				<td rowspan="3">4</td>
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>1</td>
+				
+				<td>3</td>
+			
+				<td>5</td>
+			</tr>
+			<tr>
+				<td>1</td>
+				
+				<td>3</td>
+		
+				<td>5</td>
+			</tr>
+			
+		</table>
+		
+		<!--
+			table指表格
+			tr指的是行
+			td指的是列（单元格）
+			
+			跨行就是行合并
+			没跨行就是列合并
+			
+			不管是行合并还是列合并都是写在td的身上
+			 rowspan行合并
+			 colspan 列合并
+			 
+			 
+			 四行三列
+		-->
+	</body>
+</html>
+
+```
