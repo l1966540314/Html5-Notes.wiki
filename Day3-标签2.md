@@ -104,3 +104,56 @@
 </html>
 
 ```
+
+### 标签优先级
+
+```html
+<!DOCTYPE html>
+<html>
+	<head>
+		<meta charset="UTF-8">
+		<title></title>
+		<style>
+			div div{
+				width: 50px; height: 50px; background: red;
+			}
+			/*priority:0*/
+			div{
+				width: 200px; height: 50px; background: black; color: blueviolet;
+			}
+			/*priority:1*/
+			p{
+				color: yellow;
+			}
+			/*priority:2*/
+			div p{
+				color: chartreuse;
+			}
+			/*priority:10*/
+			.line{
+				color: red;
+			}
+			/*priority:11*/
+			div .line{
+				color: blueviolet;
+			}
+			/*priority:100*/
+			#pline{
+				/*priority:最高*/
+				color: #D2691E !important;
+			}
+			/*priority:101*/
+			div #pline{
+				color: black;
+			}
+		</style>
+	</head>
+	<body>
+		<div>
+			<div></div>
+			<p class="line" id="pline" style="color: blue;">hhh</p>
+		</div>
+	</body>
+</html>
+
+```
