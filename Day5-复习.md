@@ -212,6 +212,16 @@
 ```
 ### 表格标签
 
+     table、tr、th、td、caption 等
+
+    注：之前是有嵌套关系的，要符合嵌套规范。
+
+    语义化标签：tHead、tBody、tFood
+
+    注：在一个table中，tBody是可以出现多次的，但是tHead、tFood只能出现一次。
+
+    align : left、center、right
+    valign : top、middle、bottom
 ```html
 <!DOCTYPE html>
 <html lang="en">
