@@ -23,3 +23,44 @@
 
         多光标 : alt + 鼠标左键
         ctrl + d : 选则相同元素的下一个
+
+### 文本修饰
+ 强调 -> 双标签 : <strong></strong>、<em></em>
+
+        区别：
+            1. 写法和展示效果是有区别的，一个加粗、一个斜体
+            2. strong的强调性更强，em的强调性稍弱。
+
+    下标 : <sub></sub>
+    上标 : <sup></sup>
+
+    删除文本 : <del></del>
+    插入文本 : <ins></ins>
+        注：一般情况下，删除文本都是和插入文本配合使用的。  
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+</head>
+<body>
+    <p>
+        <strong>这是一段需要强调的文本</strong>
+        <em>这是一段需要强调的文本</em>
+    </p>
+    <p>
+        a <sup>2</sup> + b<sup>2</sup> = c<sup>2</sup>  H<sub>2</sub>0
+    </p>
+    <p>
+        促销 : 原价<del>300</del>，现价<ins>100</ins>。
+    </p>
+    <p>
+        北京著名的高档百货店——<em>赛特购物中心</em>即将闭店。昨天，赛特购物中心总台服务人员表示<strong>“如果手里有购物卡请尽快到店消费”</strong>。据这位服务人员介绍，目前赛特购物中心正在进行清仓大甩卖。<del>特价电视原价3600元</del>，<ins>现清仓价只需1300元</ins>。
+    </p>
+</body>
+</html>
+
+```
