@@ -66,7 +66,7 @@
 
 ```
 
-### 跳转描点
+### 跳转锚点
 ```html
 <!DOCTYPE html>
 <html lang="en">
