@@ -243,3 +243,18 @@
     </div>
 </body>
 ```
+
+### box-sizing的使用
+
+    box-sizing:
+        盒尺寸，可以改变盒子模型的展示形态。
+        默认值： content-box :  width、height -> content
+        border-box : width、height -> content padding border
+
+        使用的场景：    
+            1. 不用再去计算一些值
+            2. 解决一些100%的问题
+
+    盒子模型的一些问题：
+        1. margin叠加问题，出现在上下margin同时存在的时候。会取上下中值较大的作为叠加的值。
+        2. margin传递问题，出现在嵌套的结构中，只是针对margin-top的问题。  
