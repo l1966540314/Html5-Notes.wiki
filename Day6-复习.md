@@ -220,3 +220,26 @@
 </html>
 
 ```
+
+### CSS继承
+文字相关的样式可以被继承
+布局相关的样式不能被继承 ( 默认是不能继承的，但是可以设置继承属性 inherit 值 )
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+    <style>
+    div{ width:300px; height:300px; border:1px red solid; color:red; font-size:30px;}
+    p{ border:inherit;}
+    </style>
+</head>
+<body>
+    <div>
+        <p>这是一个段落</p>
+    </div>
+</body>
+```
