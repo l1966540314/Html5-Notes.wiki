@@ -1,0 +1,38 @@
+### 按类型分类
+
+ block : div、p、ul、li、h1 ...
+            1. 独占一行
+            2. 支持所有样式
+            3. 不写宽的时候，跟父元素的宽相同
+            4. 所占区域是一个矩形
+
+        inline : span 、a、em、strong、img ...
+            1. 挨在一起的
+            2. 有些样式不支持，例如：width、height、margin、padding
+            3. 不写宽的时候，宽度由内容决定
+            4. 所占的区域不一定是矩形
+            5. 内联标签之间会有空隙，原因：换行产生的
+
+        inline-block : input、select ...
+            1. 挨在一起，但是支持宽高
+
+        注：布局一般用块标签，修饰文本一般用内联标签
+
+### 按内容分类
+
+[参考地址](https://html.spec.whatwg.org/multipage/dom.html)
+
+Flow：流内容
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/F.png)
+Metadata：元数据
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/M.png)
+Sectioning：分区
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/S.png)
+Heading：标题
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/H.png)
+Phrasing：措辞
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/P.png)
+Embedded：嵌入的
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/E.png)
+Interactive：互动的
+![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/I.png)
