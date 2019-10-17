@@ -59,3 +59,34 @@ Interactive：互动的
 非替换元素 : 将内容直接告诉浏览器，将其显示出来。
 
             div、h1、p ...
+
+### 箭头
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Document</title>
+
+    <style type="text/css">
+    div{
+        width: 100px; height: 100px; background-color: red;
+        /* 小手类型
+        cursor: pointer; */
+        /* 移动类型
+        cursor: move; */
+        /* 自定义 */
+        cursor: url(img/cursor.ico),auto;
+    }
+    </style>
+</head>
+<body>
+    <div>
+
+    </div>
+</body>
+</html>
+```
