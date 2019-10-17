@@ -49,3 +49,10 @@ Embedded：嵌入的
 Interactive：互动的
 
 ![](https://raw.githubusercontent.com/l1966540314/Html5-Notes/master/img/I.png)
+
+### 按显示分
+
+替换元素 :浏览器根据元素的标签和属性，来决定元素的具体显示内容。
+            img、input ...
+非替换元素 : 将内容直接告诉浏览器，将其显示出来。
+            div、h1、p ...
